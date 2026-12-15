@@ -21,11 +21,7 @@ $page_title = $page_title ?? 'Crumbly';
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="<?= htmlspecialchars(
-    rtrim(dirname($_SERVER['SCRIPT_NAME']), '/') . '/css/style.css',
-    ENT_QUOTES,
-    'UTF-8'
-) ?>?v=3">
+    <link rel="stylesheet" href="/css/style.css?v=4">
 </head>
 <body>
 <?php require __DIR__ . '/navbar.php'; ?>
